@@ -184,6 +184,7 @@
 | [0022-generate-parentheses](https://github.com/mahi-kandari/DSA/tree/master/0022-generate-parentheses) |
 | [0040-combination-sum-ii](https://github.com/mahi-kandari/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/mahi-kandari/DSA/tree/master/0046-permutations) |
+| [0095-unique-binary-search-trees-ii](https://github.com/mahi-kandari/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0212-word-search-ii](https://github.com/mahi-kandari/DSA/tree/master/0212-word-search-ii) |
 ## Dynamic Programming
 |  |
@@ -193,6 +194,7 @@
 | [0032-longest-valid-parentheses](https://github.com/mahi-kandari/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0053-maximum-subarray](https://github.com/mahi-kandari/DSA/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/mahi-kandari/DSA/tree/master/0072-edit-distance) |
+| [0095-unique-binary-search-trees-ii](https://github.com/mahi-kandari/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 | [0115-distinct-subsequences](https://github.com/mahi-kandari/DSA/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/mahi-kandari/DSA/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mahi-kandari/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -422,10 +424,12 @@
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mahi-kandari/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/mahi-kandari/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mahi-kandari/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0095-unique-binary-search-trees-ii](https://github.com/mahi-kandari/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -577,4 +581,8 @@
 |  |
 | ------- |
 | [3713-longest-balanced-substring-i](https://github.com/mahi-kandari/DSA/tree/master/3713-longest-balanced-substring-i) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0095-unique-binary-search-trees-ii](https://github.com/mahi-kandari/DSA/tree/master/0095-unique-binary-search-trees-ii) |
 <!---LeetCode Topics End-->
