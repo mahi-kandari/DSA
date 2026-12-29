@@ -260,11 +260,13 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mahi-kandari/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0200-number-of-islands](https://github.com/mahi-kandari/DSA/tree/master/0200-number-of-islands) |
+| [0655-print-binary-tree](https://github.com/mahi-kandari/DSA/tree/master/0655-print-binary-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mahi-kandari/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/mahi-kandari/DSA/tree/master/0200-number-of-islands) |
+| [0655-print-binary-tree](https://github.com/mahi-kandari/DSA/tree/master/0655-print-binary-tree) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/mahi-kandari/DSA/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1971-find-if-path-exists-in-graph](https://github.com/mahi-kandari/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/mahi-kandari/DSA/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -425,11 +427,13 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mahi-kandari/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/mahi-kandari/DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0655-print-binary-tree](https://github.com/mahi-kandari/DSA/tree/master/0655-print-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mahi-kandari/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0095-unique-binary-search-trees-ii](https://github.com/mahi-kandari/DSA/tree/master/0095-unique-binary-search-trees-ii) |
+| [0655-print-binary-tree](https://github.com/mahi-kandari/DSA/tree/master/0655-print-binary-tree) |
 ## Matrix
 |  |
 | ------- |
