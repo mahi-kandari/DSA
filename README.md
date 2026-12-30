@@ -80,6 +80,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mahi-kandari/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/mahi-kandari/DSA/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/mahi-kandari/DSA/tree/master/0075-sort-colors) |
+| [0086-partition-list](https://github.com/mahi-kandari/DSA/tree/master/0086-partition-list) |
 | [0125-valid-palindrome](https://github.com/mahi-kandari/DSA/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/mahi-kandari/DSA/tree/master/0189-rotate-array) |
 | [0295-find-median-from-data-stream](https://github.com/mahi-kandari/DSA/tree/master/0295-find-median-from-data-stream) |
@@ -312,6 +313,7 @@
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/mahi-kandari/DSA/tree/master/0024-swap-nodes-in-pairs) |
+| [0086-partition-list](https://github.com/mahi-kandari/DSA/tree/master/0086-partition-list) |
 | [0355-design-twitter](https://github.com/mahi-kandari/DSA/tree/master/0355-design-twitter) |
 | [0706-design-hashmap](https://github.com/mahi-kandari/DSA/tree/master/0706-design-hashmap) |
 ## Design
