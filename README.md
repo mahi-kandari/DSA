@@ -139,6 +139,7 @@
 | [0022-generate-parentheses](https://github.com/mahi-kandari/DSA/tree/master/0022-generate-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mahi-kandari/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/mahi-kandari/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/mahi-kandari/DSA/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/mahi-kandari/DSA/tree/master/0049-group-anagrams) |
 | [0072-edit-distance](https://github.com/mahi-kandari/DSA/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/mahi-kandari/DSA/tree/master/0115-distinct-subsequences) |
@@ -173,6 +174,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/mahi-kandari/DSA/tree/master/0044-wildcard-matching) |
 | [0410-split-array-largest-sum](https://github.com/mahi-kandari/DSA/tree/master/0410-split-array-largest-sum) |
 | [0630-course-schedule-iii](https://github.com/mahi-kandari/DSA/tree/master/0630-course-schedule-iii) |
 | [0678-valid-parenthesis-string](https://github.com/mahi-kandari/DSA/tree/master/0678-valid-parenthesis-string) |
@@ -194,6 +196,7 @@
 | [0005-longest-palindromic-substring](https://github.com/mahi-kandari/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/mahi-kandari/DSA/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/mahi-kandari/DSA/tree/master/0032-longest-valid-parentheses) |
+| [0044-wildcard-matching](https://github.com/mahi-kandari/DSA/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/mahi-kandari/DSA/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/mahi-kandari/DSA/tree/master/0072-edit-distance) |
 | [0085-maximal-rectangle](https://github.com/mahi-kandari/DSA/tree/master/0085-maximal-rectangle) |
@@ -215,6 +218,7 @@
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/mahi-kandari/DSA/tree/master/0024-swap-nodes-in-pairs) |
+| [0044-wildcard-matching](https://github.com/mahi-kandari/DSA/tree/master/0044-wildcard-matching) |
 | [0050-powx-n](https://github.com/mahi-kandari/DSA/tree/master/0050-powx-n) |
 | [0486-predict-the-winner](https://github.com/mahi-kandari/DSA/tree/master/0486-predict-the-winner) |
 ## Game Theory
